@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Github, Download, Mail, MessageCircle, Heart } from 'lucide-react'
+import { Github, Download, Mail, Heart } from 'lucide-react'
 
 const footerLinks = [
   { name: 'GitHub', href: 'https://github.com/AkiTheMemeGod/Entangled', icon: Github },
@@ -23,10 +23,7 @@ export default function Footer() {
             transition={{ duration: 0.5 }}
           >
             <div className="mb-2 flex items-center justify-center gap-2 md:justify-start">
-              <MessageCircle className="h-5 w-5 text-muted-foreground" />
-              <span className="font-display text-xl tracking-tight text-foreground">
-                Entangled<sup className="text-xs">®</sup>
-              </span>
+              <img src="/logo.svg" alt="Entangled" className="h-12 w-auto" />
             </div>
             <p className="text-sm text-muted-foreground">Where conversations come alive.</p>
           </motion.div>

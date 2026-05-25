@@ -14,8 +14,8 @@ export default function Navigation() {
   return (
     <nav className="relative z-10 mx-auto flex max-w-7xl items-center justify-between px-8 py-6">
       {/* Logo */}
-      <a href="#" className="font-display text-3xl tracking-tight text-foreground">
-        Entangled<sup className="text-xs">®</sup>
+      <a href="#" className="flex items-center">
+        <img src="/logo.svg" alt="Entangled" className="h-14 w-auto" />
       </a>
 
       {/* Desktop Nav Links */}
