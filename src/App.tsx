@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import Navigation from './components/Navigation'
 import Hero from './components/Hero'
 import ScreenshotGallery from './components/ScreenshotGallery'
@@ -16,6 +17,7 @@ function App() {
       <FAQ />
       <Download />
       <Footer />
+      <Analytics />
     </div>
   )
 }
